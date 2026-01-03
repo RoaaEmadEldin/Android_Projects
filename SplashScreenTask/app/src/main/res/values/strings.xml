@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Splash Screen Task</string>
+    <string name="splash_screen">Splash Screen</string>
+    <string name="user_is_logged_in">User is Logged In</string>
+    <string name="log_in">Log In</string>
+    <string name="login_screen">Login Screen</string>
+</resources>

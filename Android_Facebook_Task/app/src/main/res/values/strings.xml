@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Android_Facebook_Task</string>
+    <string name="email_et">Mobile number or email</string>
+    <string name="password">Password</string>
+    <string name="login">Log In</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="create_new_account">Create New Account</string>
+    <string name="facebook_logo">Facebook Logo</string>
+</resources>

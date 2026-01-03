@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Table_Layout_Task</string>
+    <string name="row1">Row1</string>
+    <string name="row2_col1">Row2 Col1</string>
+    <string name="row_4">Row 4</string>
+    <string name="row3_col3">Row3 Col3</string>
+    <string name="row3_col1">Row3 Col1</string>
+    <string name="row3_col2">Row3 Col2</string>
+</resources>

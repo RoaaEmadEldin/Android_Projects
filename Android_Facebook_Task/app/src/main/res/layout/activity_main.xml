@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_color"
+    android:orientation="vertical">
+
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_margin="100dp"
+        android:layout_marginTop="128dp"
+        android:contentDescription="@string/facebook_logo"
+        android:src="@drawable/facebook_logo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/main_et_email"
+        android:layout_width="304dp"
+        android:layout_height="52dp"
+        android:layout_marginTop="84dp"
+        android:hint="@string/email_et"
+        android:inputType="textEmailAddress"
+        android:minHeight="48dp"
+        android:padding="10dp"
+        android:textColorHint="@color/hint_color"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.494"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imageView" />
+
+    <EditText
+        android:id="@+id/main_et_password"
+        android:layout_width="304dp"
+        android:layout_height="52dp"
+        android:layout_marginTop="20dp"
+        android:hint="@string/password"
+        android:inputType="textPassword"
+        android:minHeight="48dp"
+        android:padding="10dp"
+        android:textColorHint="@color/hint_color"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/main_et_email" />
+
+    <Button
+        android:id="@+id/main_btn_login"
+        android:layout_width="304dp"
+        android:layout_height="52dp"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="@color/button_background"
+        android:padding="10dp"
+        android:text="@string/login"
+        android:textColor="@color/button_textColor"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.494"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/main_et_password" />
+
+    <TextView
+        android:id="@+id/main_tv_forgotPassword"
+        android:layout_width="268dp"
+        android:layout_height="28dp"
+        android:layout_marginStart="62dp"
+        android:layout_marginEnd="63dp"
+        android:gravity="center"
+        android:text="@string/forgot_password"
+        android:textAlignment="center"
+        android:textSize="16sp"
+        android:textStyle="italic"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/main_btn_login" />
+
+    <Button
+        android:id="@+id/main_btn_newAccount"
+        android:layout_width="304dp"
+        android:layout_height="52dp"
+        android:layout_marginVertical="50dp"
+        android:layout_marginTop="191dp"
+        android:layout_marginBottom="60dp"
+        android:backgroundTint="@color/button_background"
+        android:padding="10dp"
+        android:text="@string/create_new_account"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.494"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/main_tv_forgotPassword"
+        app:layout_constraintVertical_bias="1.0">
+
+    </Button>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+
